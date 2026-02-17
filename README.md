@@ -112,7 +112,7 @@ Affichage dynamique des produits après récupération des données.
 1.  Cloner le projet :
 
 ``` bash
-git clone https://github.com/votre-username/TP3-Asynchrone.git
+git clone https://github.com/AyoubFaradi/TP3-Asynchrone.git
 ```
 
 2.  Ouvrir le fichier index.html dans un navigateur.
